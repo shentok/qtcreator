@@ -113,7 +113,9 @@ bool GdbServerProvider::operator==(const IDebugServerProvider &other) const
             && m_peripheralDescriptionFile == p->m_peripheralDescriptionFile
             && m_initCommands == p->m_initCommands
             && m_resetCommands == p->m_resetCommands
-            && m_useExtendedRemote == p->m_useExtendedRemote;
+            && m_useExtendedRemote == p->m_useExtendedRemote
+            && m_executableFile == p->m_executableFile
+            && m_additionalArguments == p->m_additionalArguments;
 }
 
 void GdbServerProvider::toMap(Store &data) const
