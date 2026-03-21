@@ -15,6 +15,7 @@
 #include <projectexplorer/devicesupport/idevicefactory.h>
 #include <projectexplorer/devicesupport/idevicewidget.h>
 
+#include <utils/devicefileaccess.h>
 #include <utils/fileutils.h>
 #include <utils/qtcassert.h>
 #include <utils/variablechooser.h>
@@ -75,6 +76,7 @@ BareMetalDevice::BareMetalDevice()
 {
     setDisplayType(Tr::tr("Bare Metal"));
     setOsType(Utils::OsTypeOther);
+    setFileAccess(UnavailableDeviceFileAccess::instance());
 
     m_debugServerProviderId.setSettingsKey("IDebugServerProviderId");
 }
